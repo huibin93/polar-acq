@@ -1,0 +1,22 @@
+# Android / Gradle
+.gradle/
+build/
+*/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# Generated packages
+*.apk
+*.aab
+
+# Optional vendored SDK locations
+third_party/polar-ble-sdk/
+app/libs/*.aar
+
+# OS
+Thumbs.db
+.DS_Store
+
